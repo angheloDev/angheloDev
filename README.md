@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=680&lines=Full-stack+dev+working+in+TypeScript%2C+React+and+Node;I+care+about+clean+architecture+and+readable+code;Typed+schemas%2C+clear+APIs%2C+predictable+state;Refactoring+is+part+of+the+job%2C+not+a+chore;Reusable+code+that+stays+easy+to+change" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=680&lines=Full-stack+dev+working+in+TypeScript%2C+React+and+Node;Reviewing+code+is+the+new+writing+code;It+works+on+my+machine%2C+and+now+on+yours+too;The+agents+write+it%2C+I+decide+what+ships" alt="Typing SVG"/>
 
 <br/>
 
