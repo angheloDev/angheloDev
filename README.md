@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=680&lines=Full-stack+dev+working+in+TypeScript%2C+React+and+Node;I+care+about+clean+architecture+and+readable+code;Typed+schemas%2C+clear+APIs%2C+predictable+state;Refactoring+is+part+of+the+job%2C+not+a+chore;SOLID+and+DRY%2C+used+where+they+actually+help" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=680&lines=Full-stack+dev+working+in+TypeScript%2C+React+and+Node;I+care+about+clean+architecture+and+readable+code;Typed+schemas%2C+clear+APIs%2C+predictable+state;Refactoring+is+part+of+the+job%2C+not+a+chore;Reusable+code+that+stays+easy+to+change" alt="Typing SVG"/>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000)](https://anghelo-dev.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTEyIDJhMTQuNSAxNC41IDAgMCAwIDAgMjAgMTQuNSAxNC41IDAgMCAwIDAtMjAiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjwvc3ZnPg==&labelColor=000000)](https://anghelo-dev.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==&labelColor=0A66C2)](https://linkedin.com/in/angelo-galleros-8467a83a8)
 [![Email](https://img.shields.io/badge/anghelodev2021@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836)](mailto:anghelodev2021@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F)](https://instagram.com/anghelo.tsx)
@@ -44,11 +44,11 @@
 
 ## Specialization
 
-> AI can write a lot of code now. I focus on the parts that keep a codebase healthy long after it ships.
+> Nowadays, AI agents have been writing most of the code, so I focus on the parts that keep a codebase healthy long after it ships.
 
 - **System Architecture**: I design modular systems with clear boundaries, from the database schema through the API layer to deployment.
-- **Code Maintainability**: I write code the next developer can read, test and refactor without being afraid to touch it.
-- **Engineering Principles**: I apply SOLID, DRY and separation of concerns where they solve a real problem in the codebase.
+- **Code Maintainability**: I direct and review everything my AI agents write, so the code stays easy for the next developer to read, test and refactor.
+- **Engineering Principles**: I make sure each piece of code has one job and no logic gets duplicated, so changes stay small and safe.
 - **Infrastructure**: I plan for environments, deployments and long-term upkeep from the start, alongside the features.
 
 ---
@@ -69,9 +69,6 @@
 </div>
 
 ---
-
-## GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=angheloDev&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
