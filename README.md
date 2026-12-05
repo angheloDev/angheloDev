@@ -1,20 +1,21 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050810,40:001a3d,80:002b5c,100:050810&height=260&section=header&text=Angelo%20Galleros&fontSize=60&fontColor=00e5ff&animation=twinkling&fontAlignY=38&desc=%40angheloDev%20%E2%80%94%20Full%20Stack%20Developer%20%C2%B7%20Philippines%2C%20PH&descAlignY=60&descFontSize=17&descFontColor=7899cc"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050810,40:001a3d,80:002b5c,100:050810&height=260&section=header&text=Angelo%20Galleros&fontSize=60&fontColor=00e5ff&animation=twinkling&fontAlignY=38&desc=%40angheloDev%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Philippines%2C%20PH&descAlignY=60&descFontSize=17&descFontColor=7899cc"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=680&lines=Architecture+first+%C2%B7+Maintainability+always;Where+clean+abstractions+meet+production+systems;Code+that+humans+read%2C+machines+can+trust;Engineering+systems%2C+not+just+features;SOLID+%C2%B7+DRY+%C2%B7+Real-world+engineering+principles" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=680&lines=Full-stack+dev+working+in+TypeScript%2C+React+and+Node;I+care+about+clean+architecture+and+readable+code;Typed+schemas%2C+clear+APIs%2C+predictable+state;Refactoring+is+part+of+the+job%2C+not+a+chore;SOLID+and+DRY%2C+used+where+they+actually+help" alt="Typing SVG"/>
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000)](https://anghelo-dev.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==&labelColor=0A66C2)](https://linkedin.com/in/angelo-galleros-8467a83a8)
 [![Email](https://img.shields.io/badge/anghelodev2021@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836)](mailto:anghelodev2021@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F)](https://instagram.com/anghelo.tsx)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://linkedin.com/in/angelo-galleros-8467a83a8)
 
 </div>
 
 ---
 
-## ⚡ Tech Stack
+## Tech Stack
 
 **`// Frontend`**
 
@@ -41,54 +42,18 @@
 
 ---
 
-## 🎯 Specialization
+## Specialization
 
-> As AI code generation rises, I focus on what makes software last not just what ships.
+> AI can write a lot of code now. I focus on the parts that keep a codebase healthy long after it ships.
 
-<table>
-<tr>
-<td align="center" width="25%">
-
-🧱
-
-**System Architecture**
-
-Scalable, modular systems from schema layer to deployment boundary.
-
-</td>
-<td align="center" width="25%">
-
-🔧
-
-**Code Maintainability**
-
-Code that's readable, refactorable, and ready for the next engineer.
-
-</td>
-<td align="center" width="25%">
-
-📐
-
-**Engineering Principles**
-
-SOLID, DRY, separation of concerns applied to real production systems.
-
-</td>
-<td align="center" width="25%">
-
-🏗️
-
-**Infrastructure**
-
-Thinking beyond features deployments, environments, and long-term health.
-
-</td>
-</tr>
-</table>
+- **System Architecture**: I design modular systems with clear boundaries, from the database schema through the API layer to deployment.
+- **Code Maintainability**: I write code the next developer can read, test and refactor without being afraid to touch it.
+- **Engineering Principles**: I apply SOLID, DRY and separation of concerns where they solve a real problem in the codebase.
+- **Infrastructure**: I plan for environments, deployments and long-term upkeep from the start, alongside the features.
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -105,20 +70,16 @@ Thinking beyond features deployments, environments, and long-term health.
 
 ---
 
-## 🏆 GitHub Trophies
+## GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=angheloDev&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=angheloDev&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 </br>
 
 <div align="center">
 
-**`Let's go scale your business together.`**
+**`Wanna connect?`**
 
 [![Email](https://img.shields.io/badge/Send%20a%20Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anghelodev2021@gmail.com)
 
